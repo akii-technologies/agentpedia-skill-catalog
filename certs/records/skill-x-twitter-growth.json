@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2ce9fad177d5acd8e88636a3409ec2a8e1462e23b9da4073666bdbe8a74815b3",
+  "id": "skill-x-twitter-growth",
+  "issuedAt": "2026-11-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "x-twitter-growth"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f1f8dfe72e4984dd2e2647bd5a170739ff61e69643375d99d218b488ea0babc4",
+  "id": "skill-outcome-roadmap",
+  "issuedAt": "2026-11-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "outcome-roadmap"
+  },
+  "tier": "listed"
+}

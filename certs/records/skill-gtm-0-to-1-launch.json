@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f7f4ee1a25e622c909c8dc9803bcd5fb414c88d883e32dc65e7f7267c67e45d5",
+  "id": "skill-gtm-0-to-1-launch",
+  "issuedAt": "2026-11-26",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-0-to-1-launch"
+  },
+  "tier": "listed"
+}

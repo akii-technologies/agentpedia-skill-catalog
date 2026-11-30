@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0eb32d557ac199d62aa73b16844dc9f6551e7f70b681b8059ccad9d7595a1695",
+  "id": "skill-ab-test-analysis",
+  "issuedAt": "2026-11-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "ab-test-analysis"
+  },
+  "tier": "listed"
+}

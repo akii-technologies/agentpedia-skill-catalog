@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:4ac9615022b65f0eeacb41ecbfcac852c2ee8f5316d13060a1ee8c29d3717e63",
+  "id": "skill-create-prd",
+  "issuedAt": "2026-11-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "create-prd"
+  },
+  "tier": "listed"
+}

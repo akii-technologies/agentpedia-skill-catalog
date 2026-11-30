@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:991c34f5774184b582f0af1efaf288278493263f463823ba26a22b96fc80734c",
+  "id": "skill-pre-mortem",
+  "issuedAt": "2026-11-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "pre-mortem"
+  },
+  "tier": "listed"
+}
