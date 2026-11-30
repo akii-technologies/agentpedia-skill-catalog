@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ae3422d0ad93c15fbbf9135c71b57b3f64d970deb5cc11cf2b54ada7fff12ca7",
+  "id": "skill-interview-script",
+  "issuedAt": "2026-11-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "interview-script"
+  },
+  "tier": "listed"
+}

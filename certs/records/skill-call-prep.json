@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d1299ffef62dc3299c4dd9040f82f8cbd3fe7ea71b8402e552e0cd584c5c3d31",
+  "id": "skill-call-prep",
+  "issuedAt": "2026-11-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "subject": {
+    "kind": "skill",
+    "name": "call-prep"
+  },
+  "tier": "listed"
+}
