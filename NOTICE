@@ -37,3 +37,69 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/case-brief/SKILL.md
 - impediment-prioritization, Copyright GitHub, Inc., MIT
   Source: https://github.com/github/awesome-copilot/blob/f10fdb8b2660ce85c98f220b2f1ca24653768a5c/skills/impediment-prioritization/SKILL.md
+- create-prd, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md
+- pre-mortem, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/pre-mortem/SKILL.md
+- outcome-roadmap, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/outcome-roadmap/SKILL.md
+- strategy-red-team, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/strategy-red-team/SKILL.md
+- review-resume, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit/skills/review-resume/SKILL.md
+- interview-script, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/interview-script/SKILL.md
+- release-notes, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/release-notes/SKILL.md
+- summarize-interview, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/summarize-interview/SKILL.md
+- teach, Copyright (c) 2026 Matt Pocock, MIT
+  Source: https://github.com/mattpocock/skills/blob/d65391149dbb5fe76478e76fa8d5122b2aa5a70e/skills/productivity/teach/SKILL.md
+- scaffold-exercises, Copyright (c) 2026 Matt Pocock, MIT
+  Source: https://github.com/mattpocock/skills/blob/6f7f7831a625f040a8e06a0e7954826b87ce775a/skills/misc/scaffold-exercises/SKILL.md
+- ab-test-analysis, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/ab-test-analysis/SKILL.md
+- analyze-feature-requests, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/analyze-feature-requests/SKILL.md
+- security-and-hardening, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/security-and-hardening/SKILL.md
+- call-prep, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/5e504ae11498f2b8daa30d86b7dab97b2ecd8092/sales/skills/call-prep/SKILL.md
+- pre-trade-discipline-gate, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/4080042a7863f5eeb48aabeaf60bd547efb99949/skills/pre-trade-discipline-gate/SKILL.md
+- devrel-hiring, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/developer-relations-skills/blob/bc8ac6d8fbcceda4334222ec997ff3113d0f48aa/skills/devrel-hiring/SKILL.md
+- x-twitter-growth, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/91a20bafbdba2d03be133b7bf55571ceeeade638/marketing-skill/skills/x-twitter-growth/SKILL.md
+- k12-lesson-plan-creation, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/k12-teacher-skills/blob/31fd6dbb0c07cb50bb3ce7f62a4135a393bd0e8c/plugin/skills/k12-lesson-plan-creation/SKILL.md
+- prioritize-features, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-features/SKILL.md
+- sprint-plan, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/sprint-plan/SKILL.md
+- user-stories, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/user-stories/SKILL.md
+- gtm-0-to-1-launch, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/skills/gtm-0-to-1-launch/SKILL.md
+- python-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/93fc8b9ee3ef56b9b5e7261e6ce92d314cb2c1cf/skills/python-mcp-server-generator/SKILL.md
+- edge-strategy-reviewer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/1fd5da2949a56170369a0aa639da0488f2b21750/skills/edge-strategy-reviewer/SKILL.md
+- developer-platform-hiring, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/developer-platform-skills/blob/c042e5dc688e541c5078206dba695157d63961fa/skills/developer-platform-hiring/SKILL.md
+- k12-lesson-prep, Copyright 2026 Anthropic, PBC. Copyright 2026 Learning Commons., Apache-2.0
+  Source: https://github.com/anthropics/k12-teacher-skills/blob/31fd6dbb0c07cb50bb3ce7f62a4135a393bd0e8c/plugin/skills/k12-lesson-prep/SKILL.md
+- k12-check-for-understanding, Copyright 2026 Anthropic, PBC. Copyright 2026 Learning Commons., Apache-2.0
+  Source: https://github.com/anthropics/k12-teacher-skills/blob/31fd6dbb0c07cb50bb3ce7f62a4135a393bd0e8c/plugin/skills/k12-check-for-understanding/SKILL.md
+- customer-journey-map, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/customer-journey-map/SKILL.md
+- opportunity-solution-tree, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md
+- resume-tailor, Copyright (c) 2026 Claude Office Skills Contributors, MIT
+  Source: https://github.com/claude-office-skills/skills/blob/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/resume-tailor/SKILL.md
+- positioning-strategy, Copyright (c) 2026 Smit Patel, MIT
+  Source: https://github.com/beingsmit/technical-product-gtm/blob/ef1aa7dd8564b4d824021cf152468ece278e1513/skills/positioning-strategy/SKILL.md
+- product-led-growth, Copyright (c) 2026 Smit Patel, MIT
+  Source: https://github.com/beingsmit/technical-product-gtm/blob/ef1aa7dd8564b4d824021cf152468ece278e1513/skills/product-led-growth/SKILL.md
+- data-quality-checker, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/7c3c959a23b1d409929d50c7ba7b6dc4d40abdf8/skills/data-quality-checker/SKILL.md
