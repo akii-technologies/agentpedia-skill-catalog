@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:be66bab688ee5b488a6afc6736c94171438db1249ddab4c78caaecc5a18c41fb",
+  "id": "skill-brainstorming",
+  "issuedAt": "2026-11-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+  "subject": {
+    "kind": "skill",
+    "name": "brainstorming"
+  },
+  "tier": "listed"
+}

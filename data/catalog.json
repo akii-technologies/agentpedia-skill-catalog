@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:31:56.189428+00:00",
+  "generatedAt": "2026-11-30T16:12:46.263845+00:00",
   "repoUrl": "https://github.com/brandononchain/agentpedia",
   "owner": {
     "name": "Brandon",
@@ -10,13 +10,13 @@
   "aaifUrl": "https://aaif.io/projects/agent-skills",
   "studyUrl": "https://arxiv.org/abs/2607.01456",
   "stats": {
-    "skills": 146,
+    "skills": 155,
     "agents": 21,
     "categories": 23,
     "errors": 0,
     "warnings": 0,
     "info": 0,
-    "clean": 146
+    "clean": 155
   },
   "scoring": {
     "start": 100,
@@ -654,7 +654,7 @@
           "description": "A briefing from quotes and headlines already in hand.",
           "number": 3,
           "count": 0,
-          "skills": 2,
+          "skills": 3,
           "agents": 0
         },
         {
@@ -667,7 +667,7 @@
           "agents": 0
         }
       ],
-      "count": 9,
+      "count": 10,
       "agentCount": 1
     },
     {
@@ -719,7 +719,7 @@
           "description": "Checks a bill against its lines.",
           "number": 1,
           "count": 0,
-          "skills": 1,
+          "skills": 2,
           "agents": 1
         },
         {
@@ -741,7 +741,7 @@
           "agents": 0
         }
       ],
-      "count": 3,
+      "count": 4,
       "agentCount": 1
     },
     {
@@ -793,7 +793,7 @@
           "description": "Notes from a call the user describes.",
           "number": 1,
           "count": 0,
-          "skills": 2,
+          "skills": 3,
           "agents": 1
         },
         {
@@ -815,7 +815,7 @@
           "agents": 0
         }
       ],
-      "count": 7,
+      "count": 8,
       "agentCount": 1
     },
     {
@@ -1051,7 +1051,7 @@
           "description": "A lesson from the objective and the time the user sets.",
           "number": 1,
           "count": 0,
-          "skills": 4,
+          "skills": 5,
           "agents": 0
         },
         {
@@ -1073,7 +1073,7 @@
           "agents": 0
         }
       ],
-      "count": 9,
+      "count": 10,
       "agentCount": 0
     },
     {
@@ -1097,7 +1097,7 @@
           "description": "A spec from the decision already made.",
           "number": 2,
           "count": 0,
-          "skills": 9,
+          "skills": 11,
           "agents": 0
         },
         {
@@ -1106,11 +1106,11 @@
           "description": "A sequence of work. Dates stay blank unless the user supplied them.",
           "number": 3,
           "count": 0,
-          "skills": 5,
+          "skills": 7,
           "agents": 0
         }
       ],
-      "count": 19,
+      "count": 23,
       "agentCount": 0
     },
     {
@@ -1134,7 +1134,7 @@
           "description": "Questions for a conversation. It does not score a person who was not in the room.",
           "number": 2,
           "count": 0,
-          "skills": 6,
+          "skills": 7,
           "agents": 0
         },
         {
@@ -1147,11 +1147,1176 @@
           "agents": 0
         }
       ],
-      "count": 11,
+      "count": 12,
       "agentCount": 0
     }
   ],
   "skills": [
+    {
+      "name": "asb-interview-questions",
+      "title": "Asb interview questions",
+      "description": "Turns a customer-interview hypothesis into open questions that do not lead the witness. Use when the user has a hypothesis and wants interview questions, or asks how to ask customers about it without biasing the answer. It does not run the interview.",
+      "category": "people",
+      "categoryLabel": "People & Hiring",
+      "categoryBlurb": "Role notes, interview plans, and feedback from a conversation the user had.",
+      "shelfNumber": 23,
+      "subshelf": "interviews",
+      "subshelfLabel": "Interviews",
+      "callNumber": "23.2",
+      "tags": [
+        "asb",
+        "interview",
+        "questions",
+        "people"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "CC-BY-4.0",
+      "compatibility": "",
+      "author": "Jason Cohen",
+      "authorUrl": "https://github.com/asmartbear",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "asmartbear/asb-skills",
+        "commit": "fe5c300fb92a36e541ff059ff89e9fe2085c1a88",
+        "path": ".claude/skills/asb-interview-questions/SKILL.md",
+        "license": "CC-BY-4.0",
+        "url": "https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-questions/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2110,
+          "url": "/raw/skills/people/asb-interview-questions/SKILL.md"
+        }
+      ],
+      "body": "# Asb interview questions\n\nDo this one job: an asb interview questions. Adapted from `asmartbear/asb-skills` at commit `fe5c300fb92a` (CC-BY-4.0). Copyright Jason Cohen\n\n## Steps\n\n1. Confirm the hypothesis in the user's words. Ask when it is missing. Do not write questions for a hiring interview.\n2. Write questions that could confirm or negate that hypothesis. A question that only collects agreement does not count.\n3. Do not hint at one hoped-for answer. Ask about a past event, a number, a name, or a story.\n4. Leave room for an answer the user did not expect.\n5. Number the questions and map each one to the hypothesis it tests.\n6. Show the list and wait. Do not conduct the interview in this skill.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft an asb interview questions from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short asb interview questions that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/asb-interview-questions\ncp -R skills/people/asb-interview-questions/. .claude/skills/asb-interview-questions\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/asb-interview-questions\ncp -R agentpedia/skills/people/asb-interview-questions/. .claude/skills/asb-interview-questions\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/asb-interview-questions\ncp -R skills/people/asb-interview-questions/. .codex/skills/asb-interview-questions\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/asb-interview-questions\ncp -R agentpedia/skills/people/asb-interview-questions/. .codex/skills/asb-interview-questions\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/asb-interview-questions\ncp -R skills/people/asb-interview-questions/. .cursor/skills/asb-interview-questions\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/asb-interview-questions\ncp -R agentpedia/skills/people/asb-interview-questions/. .cursor/skills/asb-interview-questions\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/asb-interview-questions\ncp -R skills/people/asb-interview-questions/. bot/skills/asb-interview-questions\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/asb-interview-questions\ncp -R agentpedia/skills/people/asb-interview-questions/. bot/skills/asb-interview-questions\n"
+        }
+      },
+      "rawUrl": "/raw/skills/people/asb-interview-questions/SKILL.md",
+      "zipUrl": "/raw/zips/asb-interview-questions.zip",
+      "sourcePath": "skills/people/asb-interview-questions",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:4e71bef4bb3c244c5b84268dc18609d261814bd9b5cc1e27648b2b7ca12b2965",
+        "lockHash": "010fdd85c5a8f004f0499655110035b84beb243817e8164391d300154fd3c3ea",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "brainstorming",
+      "title": "Brainstorming",
+      "description": "Turns a vague request into a short design note before any build starts. Use when the user asks to brainstorm a feature, a component, or a plan and has not picked an approach yet.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "specs",
+      "subshelfLabel": "Specs",
+      "callNumber": "22.2",
+      "tags": [
+        "brainstorming",
+        "design",
+        "product"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Jesse Vincent",
+      "authorUrl": "https://github.com/obra",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/brainstorming/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2211,
+          "url": "/raw/skills/product/brainstorming/SKILL.md"
+        }
+      ],
+      "body": "# Brainstorming\n\nDo this one job: a brainstorming note before implementation. Adapted from `obra/superpowers` at commit `22f0b463e7a5` (MIT). Copyright (c) 2025 Jesse Vincent\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. If the request already names the change and the constraint, restate that and stop. Do not open a second project.\n3. When a non-trivial choice is missing, ask what outcome the user wants before listing approaches.\n4. Lay out two or three approaches in the user's words. Mark any fact that is still unknown.\n5. After the user picks one, write a short design note: the decision, the non-goals, and the check that would show it is done.\n6. Show the note and wait. Do not start the implementation in this skill.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: We should make onboarding feel faster. I have not picked a design. The only constraint is that we cannot add a new account field.\n\nAgent: Asks what \"faster\" means in the user's words, then offers two approaches that keep the current fields. The note names the chosen approach, the non-goal of a new field, and the check that would show onboarding is faster. Nothing is built.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/brainstorming\ncp -R skills/product/brainstorming/. .claude/skills/brainstorming\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/brainstorming\ncp -R agentpedia/skills/product/brainstorming/. .claude/skills/brainstorming\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/brainstorming\ncp -R skills/product/brainstorming/. .codex/skills/brainstorming\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/brainstorming\ncp -R agentpedia/skills/product/brainstorming/. .codex/skills/brainstorming\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/brainstorming\ncp -R skills/product/brainstorming/. .cursor/skills/brainstorming\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/brainstorming\ncp -R agentpedia/skills/product/brainstorming/. .cursor/skills/brainstorming\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/brainstorming\ncp -R skills/product/brainstorming/. bot/skills/brainstorming\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/brainstorming\ncp -R agentpedia/skills/product/brainstorming/. bot/skills/brainstorming\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/brainstorming/SKILL.md",
+      "zipUrl": "/raw/zips/brainstorming.zip",
+      "sourcePath": "skills/product/brainstorming",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:be66bab688ee5b488a6afc6736c94171438db1249ddab4c78caaecc5a18c41fb",
+        "lockHash": "1f59a0ae2acf874d018f0fd49fe570ab72ecc3a3deb346b2188e4fe8538a4bf8",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "code-to-prd",
+      "title": "Code to prd",
+      "description": "Writes a product requirements document by reading a codebase the user already has: pages, fields, routes, and endpoints. Use when the user asks to reverse-engineer requirements from that code.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "specs",
+      "subshelfLabel": "Specs",
+      "callNumber": "22.2",
+      "tags": [
+        "code",
+        "to",
+        "prd",
+        "product"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Alireza Rezvani",
+      "authorUrl": "https://github.com/alirezarezvani",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "alirezarezvani/claude-skills",
+        "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+        "path": "product-team/code-to-prd/skills/code-to-prd/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/code-to-prd/skills/code-to-prd/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 1943,
+          "url": "/raw/skills/product/code-to-prd/SKILL.md"
+        }
+      ],
+      "body": "# Code to prd\n\nDo this one job: a code to prd. Adapted from `alirezarezvani/claude-skills` at commit `b0f2dfc1c270` (MIT). Copyright (c) 2025 Alireza Rezvani\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. Global state \u2014 user info, permissions, feature flags, config\n3. Shared components \u2014 layout, nav, auth guards, error boundaries\n4. Enums & constants \u2014 status codes, type mappings, role definitions\n5. API base config \u2014 base URL, interceptors, auth headers, error handling\n6. Database models (backend) \u2014 entity relationships, field types, constraints\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft a code to prd from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short code to prd that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/code-to-prd\ncp -R skills/product/code-to-prd/. .claude/skills/code-to-prd\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/code-to-prd\ncp -R agentpedia/skills/product/code-to-prd/. .claude/skills/code-to-prd\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/code-to-prd\ncp -R skills/product/code-to-prd/. .codex/skills/code-to-prd\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/code-to-prd\ncp -R agentpedia/skills/product/code-to-prd/. .codex/skills/code-to-prd\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/code-to-prd\ncp -R skills/product/code-to-prd/. .cursor/skills/code-to-prd\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/code-to-prd\ncp -R agentpedia/skills/product/code-to-prd/. .cursor/skills/code-to-prd\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/code-to-prd\ncp -R skills/product/code-to-prd/. bot/skills/code-to-prd\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/code-to-prd\ncp -R agentpedia/skills/product/code-to-prd/. bot/skills/code-to-prd\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/code-to-prd/SKILL.md",
+      "zipUrl": "/raw/zips/code-to-prd.zip",
+      "sourcePath": "skills/product/code-to-prd",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:f48496660bb0343e33fd2238adcf2a861cf74b14cb22aeae7454db62295252ec",
+        "lockHash": "74243d6d832e7d36a84c195816299647e2e7b4e136c2136d65a5901ef9f69d31",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "gtm-board-and-investor-communication",
+      "title": "Gtm board and investor communication",
+      "description": "Drafts a board or investor update from figures and decisions the user supplies. Use when the user is preparing a board meeting, an investor note, a quarterly review, or a message about a missed number.",
+      "category": "sales-gtm",
+      "categoryLabel": "Sales & GTM",
+      "categoryBlurb": "Discovery notes, outbound sequences, and objection maps.",
+      "shelfNumber": 15,
+      "subshelf": "discovery",
+      "subshelfLabel": "Discovery",
+      "callNumber": "15.1",
+      "tags": [
+        "gtm",
+        "board",
+        "investor",
+        "sales"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Smit Patel",
+      "authorUrl": "https://github.com/github",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "github/awesome-copilot",
+        "commit": "2824beb742e016ff49afa323849982ffadecbf67",
+        "path": "skills/gtm-board-and-investor-communication/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/github/awesome-copilot/blob/2824beb742e016ff49afa323849982ffadecbf67/skills/gtm-board-and-investor-communication/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2260,
+          "url": "/raw/skills/sales-gtm/gtm-board-and-investor-communication/SKILL.md"
+        }
+      ],
+      "body": "# Gtm board and investor communication\n\nDo this one job: a gtm board and investor communication. Adapted from `github/awesome-copilot` at commit `2824beb742e0` (MIT). Copyright GitHub, Inc.\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. List only the figures the user supplied. Leave ARR, burn, runway, and pipeline blank when the user did not give them.\n3. Use a green, yellow, or red mark only when the user already labeled that figure. Do not invent a health color.\n4. Write the narrative in the user's words: the market context and the strategic update. Keep it short enough to read before the meeting.\n5. If a point can be read in the pre-read, do not script it as a live presentation.\n6. Close with the questions the user wants the board to answer. Leave a question out when the user did not ask it.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft a gtm board and investor communication from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short gtm board and investor communication that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/gtm-board-and-investor-communication\ncp -R skills/sales-gtm/gtm-board-and-investor-communication/. .claude/skills/gtm-board-and-investor-communication\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/gtm-board-and-investor-communication\ncp -R agentpedia/skills/sales-gtm/gtm-board-and-investor-communication/. .claude/skills/gtm-board-and-investor-communication\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/gtm-board-and-investor-communication\ncp -R skills/sales-gtm/gtm-board-and-investor-communication/. .codex/skills/gtm-board-and-investor-communication\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/gtm-board-and-investor-communication\ncp -R agentpedia/skills/sales-gtm/gtm-board-and-investor-communication/. .codex/skills/gtm-board-and-investor-communication\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/gtm-board-and-investor-communication\ncp -R skills/sales-gtm/gtm-board-and-investor-communication/. .cursor/skills/gtm-board-and-investor-communication\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/gtm-board-and-investor-communication\ncp -R agentpedia/skills/sales-gtm/gtm-board-and-investor-communication/. .cursor/skills/gtm-board-and-investor-communication\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/gtm-board-and-investor-communication\ncp -R skills/sales-gtm/gtm-board-and-investor-communication/. bot/skills/gtm-board-and-investor-communication\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/gtm-board-and-investor-communication\ncp -R agentpedia/skills/sales-gtm/gtm-board-and-investor-communication/. bot/skills/gtm-board-and-investor-communication\n"
+        }
+      },
+      "rawUrl": "/raw/skills/sales-gtm/gtm-board-and-investor-communication/SKILL.md",
+      "zipUrl": "/raw/zips/gtm-board-and-investor-communication.zip",
+      "sourcePath": "skills/sales-gtm/gtm-board-and-investor-communication",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:8fb8ba83f66e0d2fcbeda9a835fd78d38626d0c3617d3e290ada86925e2b0c18",
+        "lockHash": "7c59a46ebbc8612029e151abd83231aa366e4a255146f8b88bcb5a01e3c840c1",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "improve-animations",
+      "title": "Improve animations",
+      "description": "Surveys animation and motion code and writes a prioritized audit with implementation plans. It does not edit the source. Use when the user asks to improve the animations, audit the motion, or plan animation fixes.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "roadmaps",
+      "subshelfLabel": "Roadmaps",
+      "callNumber": "22.3",
+      "tags": [
+        "improve",
+        "animations",
+        "product"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Emil Kowalski",
+      "authorUrl": "https://github.com/emilkowalski",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+        "path": "skills/improve-animations/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/improve-animations/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2328,
+          "url": "/raw/skills/product/improve-animations/SKILL.md"
+        }
+      ],
+      "body": "# Improve animations\n\nDo this one job: an improve animations. Adapted from `emilkowalski/skills` at commit `cdc447ac47ad` (MIT). Copyright (c) 2026 Emil Kowalski\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. Stack: framework, motion libraries (Framer Motion / Motion, React Spring, GSAP, plain CSS, WAAPI), component libraries (Radix, Base UI, shadcn/ui).\n3. Where motion lives: global CSS/tokens (--ease-, --duration-), Tailwind config, keyframe definitions, transition/animate props, gesture handlers.\n4. Conventions: existing easing tokens, duration scales, spring configs \u2014 plans must extend these, not invent parallel ones.\n5. Personality: is this a playful consumer app or a crisp dashboard? Cohesion findings depend on it.\n6. Frequency map: which animated elements are hit 100+ times/day (command palette, keyboard shortcuts, list hover) vs. occasionally (modals, toasts) vs. rarely (onboarding). This drives severity.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft an improve animations from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short improve animations that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/improve-animations\ncp -R skills/product/improve-animations/. .claude/skills/improve-animations\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/improve-animations\ncp -R agentpedia/skills/product/improve-animations/. .claude/skills/improve-animations\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/improve-animations\ncp -R skills/product/improve-animations/. .codex/skills/improve-animations\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/improve-animations\ncp -R agentpedia/skills/product/improve-animations/. .codex/skills/improve-animations\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/improve-animations\ncp -R skills/product/improve-animations/. .cursor/skills/improve-animations\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/improve-animations\ncp -R agentpedia/skills/product/improve-animations/. .cursor/skills/improve-animations\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/improve-animations\ncp -R skills/product/improve-animations/. bot/skills/improve-animations\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/improve-animations\ncp -R agentpedia/skills/product/improve-animations/. bot/skills/improve-animations\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/improve-animations/SKILL.md",
+      "zipUrl": "/raw/zips/improve-animations.zip",
+      "sourcePath": "skills/product/improve-animations",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:c82156bbdbacfdc78ddcfb0e94403d37b030c2d9ef42efbe8c134494810badf8",
+        "lockHash": "70a54e2b6b20ebe9ec7ebfdd6e5d7e562ce89f951881b0eb835eb8b6e59d9372",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "invoice-chase",
+      "title": "Invoice chase",
+      "description": "Drafts an overdue-invoice reminder from the aging and payment history the user supplies. A good payer gets a gentle note and a repeat late payer gets a firm one. Use when the user asks who owes them money or wants a follow-up on an unpaid invoice. It does not send the note.",
+      "category": "finance-ops",
+      "categoryLabel": "Finance & Ops",
+      "categoryBlurb": "Checks an invoice against its lines, totals a spend export, and builds a forecast only from actuals the user provides. A figure that is not in the file stays blank. This is bookkeeping support, not tax, audit, or investment advice.",
+      "shelfNumber": 13,
+      "subshelf": "invoices",
+      "subshelfLabel": "Invoices",
+      "callNumber": "13.1",
+      "tags": [
+        "invoice",
+        "chase",
+        "finance"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "Anthropic",
+      "authorUrl": "https://github.com/anthropics",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "anthropics/knowledge-work-plugins",
+        "commit": "5e504ae11498f2b8daa30d86b7dab97b2ecd8092",
+        "path": "small-business/skills/invoice-chase/SKILL.md",
+        "license": "Apache-2.0",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/5e504ae11498f2b8daa30d86b7dab97b2ecd8092/small-business/skills/invoice-chase/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2180,
+          "url": "/raw/skills/finance-ops/invoice-chase/SKILL.md"
+        }
+      ],
+      "body": "# Invoice chase\n\nDo this one job: an invoice chase. Adapted from `anthropics/knowledge-work-plugins` at commit `5e504ae11498` (Apache-2.0). Copyright Anthropic\n\n## Steps\n\n1. Confirm the customer, the amount, the due date, and the payment history the user supplied. Ask when one of those is missing.\n2. Score the customer from that history only: good payer, occasionally late, or repeat late. Do not look up a payment processor.\n3. Draft one reminder. A good payer gets a gentle note. A repeat late payer gets a firm note. Quote only amounts and dates the user supplied.\n4. Leave a pay link blank unless the user pasted one.\n5. Show the draft and wait. Do not send email and do not mark the invoice paid.\n6. Name the history that set the tone, and the facts that were missing.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft an invoice chase from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short invoice chase that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/invoice-chase\ncp -R skills/finance-ops/invoice-chase/. .claude/skills/invoice-chase\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/invoice-chase\ncp -R agentpedia/skills/finance-ops/invoice-chase/. .claude/skills/invoice-chase\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/invoice-chase\ncp -R skills/finance-ops/invoice-chase/. .codex/skills/invoice-chase\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/invoice-chase\ncp -R agentpedia/skills/finance-ops/invoice-chase/. .codex/skills/invoice-chase\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/invoice-chase\ncp -R skills/finance-ops/invoice-chase/. .cursor/skills/invoice-chase\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/invoice-chase\ncp -R agentpedia/skills/finance-ops/invoice-chase/. .cursor/skills/invoice-chase\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/invoice-chase\ncp -R skills/finance-ops/invoice-chase/. bot/skills/invoice-chase\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/invoice-chase\ncp -R agentpedia/skills/finance-ops/invoice-chase/. bot/skills/invoice-chase\n"
+        }
+      },
+      "rawUrl": "/raw/skills/finance-ops/invoice-chase/SKILL.md",
+      "zipUrl": "/raw/zips/invoice-chase.zip",
+      "sourcePath": "skills/finance-ops/invoice-chase",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:21b8d2f255d74c897df326fc12265938ba0c5ddc488d6c60d10d9fbb8153fc0d",
+        "lockHash": "627f93c4db0f2ce85a7e1b65ffefa0776571f1ef1a7e61af9e7cabb64183758e",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "latex-posters",
+      "title": "Latex posters",
+      "description": "Creates a conference research poster in LaTeX from the content and the venue size the user supplies. Use when the user asks for a beamerposter, tikzposter, or baposter layout, or for a print preflight of that poster.",
+      "category": "education",
+      "categoryLabel": "Education",
+      "categoryBlurb": "Lesson plans, practice sets, and checks of what a learner can already do.",
+      "shelfNumber": 21,
+      "subshelf": "lessons",
+      "subshelfLabel": "Lessons",
+      "callNumber": "21.1",
+      "tags": [
+        "latex",
+        "posters",
+        "education"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "K-Dense Inc.",
+      "authorUrl": "https://github.com/K-Dense-AI",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "K-Dense-AI/scientific-agent-skills",
+        "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+        "path": "skills/latex-posters/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/latex-posters/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 1951,
+          "url": "/raw/skills/education/latex-posters/SKILL.md"
+        }
+      ],
+      "body": "# Latex posters\n\nDo this one job: a latex posters. Adapted from `K-Dense-AI/scientific-agent-skills` at commit `4c84072e38c3` (MIT). Copyright (c) 2025 K-Dense Inc.\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. Record exact paper width, height, orientation, venue rules, and printer requirements.\n3. Choose 1-3 main messages and the results needed to support them. A useful starting\n4. Preserve study design, sample sizes, units, effect sizes, uncertainty, limitations,\n5. Use actual analysis outputs for plots and original research images for evidence.\n6. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft a latex posters from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short latex posters that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/latex-posters\ncp -R skills/education/latex-posters/. .claude/skills/latex-posters\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/latex-posters\ncp -R agentpedia/skills/education/latex-posters/. .claude/skills/latex-posters\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/latex-posters\ncp -R skills/education/latex-posters/. .codex/skills/latex-posters\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/latex-posters\ncp -R agentpedia/skills/education/latex-posters/. .codex/skills/latex-posters\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/latex-posters\ncp -R skills/education/latex-posters/. .cursor/skills/latex-posters\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/latex-posters\ncp -R agentpedia/skills/education/latex-posters/. .cursor/skills/latex-posters\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/latex-posters\ncp -R skills/education/latex-posters/. bot/skills/latex-posters\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/latex-posters\ncp -R agentpedia/skills/education/latex-posters/. bot/skills/latex-posters\n"
+        }
+      },
+      "rawUrl": "/raw/skills/education/latex-posters/SKILL.md",
+      "zipUrl": "/raw/zips/latex-posters.zip",
+      "sourcePath": "skills/education/latex-posters",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:6d17f23bd1869ac7eb6ebb10fedccec675b2844e5333862f7de0f375da28a21f",
+        "lockHash": "ba75e955aacc6d5a2ff1462f14e831422ed32b2285e9abd13b5a798732f27760",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "option-vol-analysis",
+      "title": "Option vol analysis",
+      "description": "Compares implied volatility with realized volatility from a surface, option prices, and a price history the user already has. Use when the user asks whether an option looks expensive or wants a volatility briefing from those figures. It does not place an order.",
+      "category": "trading",
+      "categoryLabel": "Trading & Markets",
+      "categoryBlurb": "Trade journals, position size, session briefs, plans, and event blackouts.",
+      "shelfNumber": 11,
+      "subshelf": "research",
+      "subshelfLabel": "Research",
+      "callNumber": "11.3",
+      "tags": [
+        "option",
+        "vol",
+        "analysis",
+        "trading"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "Anthropic",
+      "authorUrl": "https://github.com/anthropics",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "anthropics/financial-services",
+        "commit": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f",
+        "path": "plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md",
+        "license": "Apache-2.0",
+        "url": "https://github.com/anthropics/financial-services/blob/3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f/plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2485,
+          "url": "/raw/skills/trading/option-vol-analysis/SKILL.md"
+        }
+      ],
+      "body": "# Option vol analysis\n\nDo this one job: an option vol analysis. Adapted from `anthropics/financial-services` at commit `3e32c2287dcb` (Apache-2.0). Copyright Anthropic\n\n## Steps\n\n1. Confirm the underlying, the expiry, and which series the user supplied: an implied-vol surface, option prices, or daily closes. Ask for a missing series instead of fetching one.\n2. From the surface the user supplied, report at-the-money vol by expiry and the skew already in that file. Leave a tenor blank when that point is missing.\n3. From the option prices the user supplied, report premium, delta, gamma, vega, theta, and implied vol only when those numbers are present.\n4. From daily closes the user supplied, compute close-to-close realized vol for a window the user named. If no window was named, use 20 trading days and say so.\n5. Compare that realized vol with the implied vol of the same tenor. Leave the comparison blank when either series is missing.\n6. State whether implied vol sits above or below realized vol. Do not recommend a trade and do not send an order.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft an option vol analysis from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short option vol analysis that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/option-vol-analysis\ncp -R skills/trading/option-vol-analysis/. .claude/skills/option-vol-analysis\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/option-vol-analysis\ncp -R agentpedia/skills/trading/option-vol-analysis/. .claude/skills/option-vol-analysis\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/option-vol-analysis\ncp -R skills/trading/option-vol-analysis/. .codex/skills/option-vol-analysis\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/option-vol-analysis\ncp -R agentpedia/skills/trading/option-vol-analysis/. .codex/skills/option-vol-analysis\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/option-vol-analysis\ncp -R skills/trading/option-vol-analysis/. .cursor/skills/option-vol-analysis\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/option-vol-analysis\ncp -R agentpedia/skills/trading/option-vol-analysis/. .cursor/skills/option-vol-analysis\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/option-vol-analysis\ncp -R skills/trading/option-vol-analysis/. bot/skills/option-vol-analysis\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/option-vol-analysis\ncp -R agentpedia/skills/trading/option-vol-analysis/. bot/skills/option-vol-analysis\n"
+        }
+      },
+      "rawUrl": "/raw/skills/trading/option-vol-analysis/SKILL.md",
+      "zipUrl": "/raw/zips/option-vol-analysis.zip",
+      "sourcePath": "skills/trading/option-vol-analysis",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:9de54285a32a3fd52ee946afbc05c7b939eeb3bf50fa92b3b246f76e6050d650",
+        "lockHash": "dd2942f20fd985b076f960b70d07e671ca5b48a7c6dca50f10ba581e730df8cf",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "roadmap-communicator",
+      "title": "Roadmap communicator",
+      "description": "Write roadmap narratives, release notes, changelogs, stakeholder updates. Use whenever the user explains plans to execs, engineers or customers.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "roadmaps",
+      "subshelfLabel": "Roadmaps",
+      "callNumber": "22.3",
+      "tags": [
+        "roadmap",
+        "communicator",
+        "product"
+      ],
+      "added": "2026-11-30",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Alireza Rezvani",
+      "authorUrl": "https://github.com/alirezarezvani",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "alirezarezvani/claude-skills",
+        "commit": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+        "path": "product-team/skills/roadmap-communicator/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/skills/roadmap-communicator/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2109,
+          "url": "/raw/skills/product/roadmap-communicator/SKILL.md"
+        }
+      ],
+      "body": "# Roadmap communicator\n\nDo this one job: a roadmap communicator. Adapted from `alirezarezvani/claude-skills` at commit `b0f2dfc1c270` (MIT). Copyright (c) 2025 Alireza Rezvani\n\n## Steps\n\n1. Confirm the inputs the user actually supplied. Ask about a missing fact instead of inventing it.\n2. Now / Next / Later fits uncertain dates. State direction and leave a date blank when the user did not supply one.\n3. A timeline roadmap fits a fixed date the user named. List only the risks and dependencies the user supplied.\n4. A theme-based roadmap groups work by the problem or objective the user named.\n5. Match the note to the reader the user named: board, engineering, or customers.\n6. For a release note, lead with the user-facing change. Leave internal implementation detail out unless the reader is engineering.\n7. Validate the draft against that list: every claim traces to the user, and the gaps stay labeled unknown.\n\n## Example\n\nUser: Draft a roadmap communicator from the notes in this message. Leave any figure I did not state as unknown.\n\nAgent: A short roadmap communicator that uses only those notes, names the gaps, and points at the check that would show it is done.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/roadmap-communicator\ncp -R skills/product/roadmap-communicator/. .claude/skills/roadmap-communicator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/roadmap-communicator\ncp -R agentpedia/skills/product/roadmap-communicator/. .claude/skills/roadmap-communicator\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/roadmap-communicator\ncp -R skills/product/roadmap-communicator/. .codex/skills/roadmap-communicator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/roadmap-communicator\ncp -R agentpedia/skills/product/roadmap-communicator/. .codex/skills/roadmap-communicator\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/roadmap-communicator\ncp -R skills/product/roadmap-communicator/. .cursor/skills/roadmap-communicator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/roadmap-communicator\ncp -R agentpedia/skills/product/roadmap-communicator/. .cursor/skills/roadmap-communicator\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/roadmap-communicator\ncp -R skills/product/roadmap-communicator/. bot/skills/roadmap-communicator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/roadmap-communicator\ncp -R agentpedia/skills/product/roadmap-communicator/. bot/skills/roadmap-communicator\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/roadmap-communicator/SKILL.md",
+      "zipUrl": "/raw/zips/roadmap-communicator.zip",
+      "sourcePath": "skills/product/roadmap-communicator",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+        "contentDigest": "sha256:77cb86027887c38ea1b6aba15ba304ba7bf768a3367b7501a3a58932e877b398",
+        "lockHash": "bedd08e2bd0a86dcd7024afd89c1eaf66afe52ebe2c42779b424d1d41729b464",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-11-30",
+        "expiresAt": "2027-02-28",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
     {
       "name": "customer-journey-map",
       "title": "Customer journey map",
@@ -21558,6 +22723,21 @@
   ],
   "drops": [
     {
+      "date": "2026-11-30",
+      "skills": [
+        "latex-posters",
+        "invoice-chase",
+        "asb-interview-questions",
+        "brainstorming",
+        "code-to-prd",
+        "improve-animations",
+        "roadmap-communicator",
+        "gtm-board-and-investor-communication",
+        "option-vol-analysis"
+      ],
+      "agents": []
+    },
+    {
       "date": "2026-11-27",
       "skills": [
         "k12-check-for-understanding",
@@ -22144,15 +23324,15 @@
       }
     ],
     "stats": {
-      "entries": 167,
+      "entries": 176,
       "grades": {
-        "A": 167,
+        "A": 176,
         "B": 0,
         "C": 0,
         "D": 0,
         "F": 0
       },
-      "passed": 167,
+      "passed": 176,
       "warning": 0,
       "onHold": 0
     }

@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3824,
-    "imported": 47,
-    "rejected": 21,
+    "queued": 3809,
+    "imported": 56,
+    "rejected": 27,
     "discovered": 6693
   },
   "candidates": [
@@ -177,8 +177,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorming"
     },
     {
       "name": "browser-testing-with-devtools",
@@ -3165,8 +3165,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 174.04,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-board-and-investor-communication"
     },
     {
       "name": "gtm-enterprise-onboarding",
@@ -3621,8 +3621,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 168.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/latex-posters"
     },
     {
       "name": "legal-risk-assessment",
@@ -3657,8 +3657,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 168.65,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps give operational molecular-dynamics parameters for protein and small-molecule drug-binding simulations, and the steps are cut off mid-sentence"
     },
     {
       "name": "content-creation",
@@ -3717,8 +3717,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 168.49,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/using-datasets.md"
     },
     {
       "name": "sql-queries",
@@ -3789,8 +3789,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 168.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: upstream file only points at two other skills, so the adaptation is a generic stub filed on People"
     },
     {
       "name": "impediment-prioritization",
@@ -3813,8 +3813,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 168.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/improve-animations"
     },
     {
       "name": "recipe-create-classroom-course",
@@ -3861,8 +3861,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 168.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: overlaps write-spec, the shelf guess was People, and a step tells the agent to publish to an issue tracker"
     },
     {
       "name": "seo-audit",
@@ -3933,8 +3933,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 167.71,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: main already has outbound-sequence for a cold email and a multi-touch sequence"
     },
     {
       "name": "daily-briefing",
@@ -4641,8 +4641,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 166.7,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/finance-ops/invoice-chase"
     },
     {
       "name": "zoom-apps-sdk",
@@ -4665,8 +4665,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 166.62,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/option-vol-analysis"
     },
     {
       "name": "plan-payroll",
@@ -6093,8 +6093,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 158.58,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/code-to-prd"
     },
     {
       "name": "api-design-principles",
@@ -6189,8 +6189,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 157.93,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/roadmap-communicator"
     },
     {
       "name": "archify-review",
@@ -17097,8 +17097,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that refer to a script the import did not include"
     },
     {
       "name": "alphagenome-atlas-website-links",
@@ -31293,8 +31293,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-questions"
     },
     {
       "name": "tooluniverse-systems-biology",

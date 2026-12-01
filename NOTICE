@@ -103,3 +103,21 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/beingsmit/technical-product-gtm/blob/ef1aa7dd8564b4d824021cf152468ece278e1513/skills/product-led-growth/SKILL.md
 - data-quality-checker, Copyright (c) 2026 TraderMonty, MIT
   Source: https://github.com/tradermonty/claude-trading-skills/blob/7c3c959a23b1d409929d50c7ba7b6dc4d40abdf8/skills/data-quality-checker/SKILL.md
+- latex-posters, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/4c84072e38c381581b8217a314211d24cc20a4d3/skills/latex-posters/SKILL.md
+- improve-animations, Copyright (c) 2026 Emil Kowalski, MIT
+  Source: https://github.com/emilkowalski/skills/blob/cdc447ac47ade70daa931b5134a56f9ba0b26e95/skills/improve-animations/SKILL.md
+- code-to-prd, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/code-to-prd/skills/code-to-prd/SKILL.md
+- roadmap-communicator, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/skills/roadmap-communicator/SKILL.md
+- brainstorming, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md
+- gtm-board-and-investor-communication, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/2824beb742e016ff49afa323849982ffadecbf67/skills/gtm-board-and-investor-communication/SKILL.md
+- invoice-chase, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/5e504ae11498f2b8daa30d86b7dab97b2ecd8092/small-business/skills/invoice-chase/SKILL.md
+- option-vol-analysis, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f/plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md
+- asb-interview-questions, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-questions/SKILL.md

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f48496660bb0343e33fd2238adcf2a861cf74b14cb22aeae7454db62295252ec",
+  "id": "skill-code-to-prd",
+  "issuedAt": "2026-11-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "943004fc69a38fe41b59da5bfda127527ef2e736",
+  "subject": {
+    "kind": "skill",
+    "name": "code-to-prd"
+  },
+  "tier": "listed"
+}
