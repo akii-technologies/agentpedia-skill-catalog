@@ -28,17 +28,24 @@ Adapted from the Akii SEO & AI Search Optimizer at commit `aed4de4e3beb` (MIT). 
 
 ## Steps
 
-1. Record the supplied URL or HTML, the expected page type, and which pages the user wants checked.
-2. Check the HTTP status, canonical URL, index directives, and crawl restrictions when evidence is available. Label unavailable checks as unknown.
-3. Review the title, description, main heading, important internal links, and structured data. Check whether each item matches the page.
-4. Return the URL and evidence for each finding, ordered by which issue to fix first. Include one way to verify each proposed fix.
-5. Validate the report against the supplied material. Keep facts and estimates distinct.
+1. Record the supplied URL or HTML, the expected page type, and the pages in scope.
+2. Check the HTTP status and final URL. Read `robots.txt` for crawler rules that cover the page and its assets. Check whether the relevant sitemap lists the intended URL.
+3. Inspect the robots meta tag and the `X-Robots-Tag` response header for `noindex`. Compare the canonical URL with the intended index URL. Use only the evidence available for each check.
+4. Review the title, description, main heading, heading order, important internal links, and structured data. Check whether each item matches the page.
+5. For each finding, give its impact, the URL, the evidence, and one way to verify the fix. Order the findings by impact. Label unavailable checks as unknown.
+6. Validate the report against the supplied material. Keep facts and estimates distinct.
 
 ## Example
 
-User: Audit this HTML for https://example.com/services. It includes a services heading and a canonical link to the home page.
+User: Audit the supplied HTML for https://example.com/services. It includes an H1 of “Services” and a canonical link to https://example.com/.
 
-Agent: Flags the canonical mismatch for review and quotes the exact canonical URL. It records server status and crawler access as unknown until those checks can be run.
+Agent:
+
+- **Finding:** The services page points to the home page as its canonical URL. If the services page should appear in search, this could keep it from being indexed separately.
+- **Evidence:** The HTML for https://example.com/services sets the canonical to `https://example.com/`.
+- **Verify the fix:** Confirm the intended index URL. If it is the services page, fetch that page after the fix and check that its canonical points to itself.
+- **Heading:** The H1 “Services” matches the page topic.
+- **Unknown:** HTTP status, response headers, `robots.txt`, and sitemap coverage. The user supplied HTML only.
 
 ## Boundaries
 
